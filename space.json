@@ -1,0 +1,8 @@
+{
+  "description": "Un jeu d'échecs jouable dans le navigateur où l'utilisateur affronte Caine, son agent personnel.",
+  "entry": "index.html",
+  "name": "Échecs contre Caine",
+  "platformVersion": 15,
+  "runtime": "static",
+  "slug": "echecs-contre-caine"
+}
